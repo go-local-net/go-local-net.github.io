@@ -1,0 +1,8 @@
+title: "Go Local Knowledge Base"
+description: "Go local. Go further."
+url: "https://go-local-net.github.io"
+theme: minima
+header_pages:
+  - index.md
+plugins:
+  - jekyll-seo-tag
