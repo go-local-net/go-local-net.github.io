@@ -4,13 +4,13 @@ layout: page
 permalink: /about-go-local-net/
 ---
 
-Go Local lists 192 local businesses spread across 8 categories and 4 cities, built so people can find and pick a local business quickly. The name states the goal directly: choose the business down the street over the one across the country, and do it without scrolling through pages of unrelated results. Go local. Go further.
+Go Local lists businesses near the searcher rather than businesses several states away. Go local. Go further.
 
-That urgency drives the site's design. Someone arriving here is usually already leaning toward a local option, and the directory's job is to shorten the distance between that instinct and an actual phone call or visit — fewer clicks, less scrolling, a quicker route from search to decision.
+The premise is straightforward: pick the nearby business over the distant one, because a local owner picks up the phone today, arrives on schedule, and resolves the issue before a national call center's hold music even finishes. Go Local's purpose is to surface that owner to the person looking for them, and the tagline — Go local. Go further — functions less as marketing copy and more as the bias the whole site is built on.
 
-The 8 categories give shoppers a direct path to the type of business they're after, without sorting through listings that don't match. Each of the 4 cities covered has its own section of the directory, so searches stay tied to businesses a visitor can actually reach instead of a generic nationwide list. Category pages and city pages serve as the two main routes into the full set of 192 listings, so a visitor can narrow by need or by location in either order.
+The directory holds 192 listings across 8 categories and 4 cities, supported by 14 blog posts making the argument for buying local. That scope keeps the directory built for actual searching rather than aimless scrolling — each category and city carries enough depth to be useful without drowning a visitor in choices.
 
-Alongside the listings, the directory carries 12 blog posts that fill in detail on what shopping local looks like in practice — context the listings alone don't provide.
+Listings are grouped by category first, so someone looking for a plumber or a bakery stays within that one group rather than wading through all 192, via the [eight categories](/categories) into which Go Local sorts its businesses. Location then narrows the results, with each of the [four cities](/cities) holding its own segment of the directory, so trade and town combine into a short, workable list. The [fourteen blog posts](/blog) run alongside the listings, adding context to the categories and cities beyond just a name, address, and phone number.
 
 ## Organization data
 

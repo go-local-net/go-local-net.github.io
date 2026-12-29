@@ -30,6 +30,7 @@ Go local. Go further.
 - [Clearwater, FL on Go Local](/areas/clearwater/)
 - [Indianapolis, IN on Go Local](/areas/indianapolis/)
 - [Mobile, AL on Go Local](/areas/mobile/)
+- [Provo, UT on Go Local](/areas/provo/)
 
 ## Featured Businesses
 
